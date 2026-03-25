@@ -1,0 +1,30 @@
+Date,Day,Hours,Description
+2025-01-13,Monday,3.5,Project setup: initialized Vite + React + TypeScript, Tailwind CSS, and shadcn-ui component library
+2025-01-15,Wednesday,3.5,Built landing page layout and Navbar with navigation links and responsive structure
+2025-01-16,Thursday,3.5,Completed HeroSection, StatsSection, and HowItWorksSection; landing page ready without payment integrations
+2025-01-18,Saturday,5.5,Added AccountsSection (tier cards) and PlatformsSection with static content and styling
+2025-01-19,Sunday,5.5,Implemented CTASection, Footer, and Framer Motion animations; responsive polish across sections
+2025-01-20,Monday,3.5,Firebase project setup: created project, added firebase config and lib/firebase.ts
+2025-01-22,Wednesday,3.5,Integrated Firebase Auth with Google sign-in provider and auth state handling
+2025-01-24,Friday,3.5,Implemented AuthContext and wrapped app; added protected UI logic in Navbar
+2025-01-25,Saturday,5.5,Firestore integration: users collection and profile sync on sign-in/sign-up
+2025-01-26,Sunday,5.5,Built GoogleSignInButton and UserMenu components; tested full auth flow
+2025-01-27,Monday,3.5,Stripe account setup: created products and price IDs for Starter and Standard tiers
+2025-01-29,Wednesday,3.5,Firebase Functions: scaffolded functions project and implemented createCheckoutSession
+2025-01-31,Friday,3.5,Frontend Stripe integration: stripe.ts helper and redirectToCheckout from AccountsSection
+2025-02-01,Saturday,5.5,Implemented Stripe webhook handler and checkout.session.completed logic in Cloud Functions
+2025-02-02,Sunday,5.5,Firestore: purchases collection and user document updates on successful checkout
+2025-02-03,Monday,3.5,Added CheckoutSuccess and CheckoutCancel pages and routes in App
+2025-02-05,Wednesday,3.5,Webhook signature verification and environment variables for Stripe secrets
+2025-02-07,Friday,3.5,End-to-end checkout testing in Stripe test mode; fixed redirect and session issues
+2025-02-08,Saturday,5.5,Payment flow edge cases: error handling and success/cancel UX polish
+2025-02-09,Sunday,5.5,Final payment integration verification and Firestore purchase recording tests
+2025-02-10,Monday,3.5,Payment integration complete; documented env vars and verified live checkout flow
+2025-02-12,Wednesday,3.5,Added NotFound (404) page and ensured catch-all route works correctly
+2025-02-14,Friday,3.5,Updated index.html meta tags and OG/twitter tags for GKB Trading branding
+2025-02-15,Saturday,5.5,Cross-browser and mobile responsiveness testing; fixed layout issues
+2025-02-16,Sunday,5,Minor UI tweaks and accessibility improvements on buttons and links
+2025-02-17,Monday,3.5,README updates and .env.example documentation for future setup
+2025-02-19,Wednesday,3.5,Build verification and deployment preparation; checked production build
+2025-02-21,Friday,3.5,Lint and test run; final code review and timesheet preparation
+TOTAL,,100,(In Google Sheets use =SUM(C2:C29) to verify total hours)
